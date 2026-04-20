@@ -1,0 +1,24 @@
+# Python (Backend)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+*.db
+.md
+
+# Angular (Frontend)
+node_modules/
+dist/
+.angular/
+.vscode/
+
+# Varios
+.DS_Store
+Thumbs.db
+.env
+.dart_tool/
+build/
+*.pyc
+__pycache__/
+venv/
